@@ -1,4 +1,3 @@
-Welcome to the misc wiki!
 
 https://www.testingexcellence.com/
 https://goessner.net/articles/JsonPath/
