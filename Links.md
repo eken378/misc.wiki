@@ -11,6 +11,7 @@ https://www.oracle.com/technetwork/articles/index.html
 https://docs.oracle.com/javase/7/docs/technotes/tools/share/jstat.html#printcompilation_option
 https://issuu.com
 https://www.firstbeat.com/wp-content/uploads/2015/10/white_paper_training_effect.pdf
+http://vivadisplay.sjofartsverket.se
 
 
 
